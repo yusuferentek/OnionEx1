@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/OnionVb02.Application/OnionVb02.Application.csproj" Id="9a385f9c-5490-4471-9c47-f8ff28b87f77" />
+    <Project Path="Core/OnionVb02.Contract/OnionVb02.Contract.csproj" />
+    <Project Path="Core/OnionVb02.Domain/OnionVb02.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/OnionVb02.InnerInfrastructure/OnionVb02.InnerInfrastructure.csproj" Id="7315cbf8-b3fe-463f-9080-df0563ebf8f8" />
+    <Project Path="Infrastructure/OnionVb02.Persistence/OnionVb02.Persistence.csproj" Id="d40dfac5-cdc7-41b3-9067-46af3b722fb4" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/OnionVb02.WebApi/OnionVb02.WebApi.csproj" Id="f23b3dbf-5b41-4fa8-beee-d623ecb68b32" />
+  </Folder>
+</Solution>
